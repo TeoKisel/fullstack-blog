@@ -11,7 +11,7 @@ const userSchema = new mng.Schema(
       type: String,
       require: true,
     },
-    passwordHash: {
+    hashedPassword: {
       type: String,
       require: true,
     },
@@ -22,4 +22,4 @@ const userSchema = new mng.Schema(
   },
 );
 
-export default mng.model('user', userSchema)
+export default mng.model('User', userSchema)
